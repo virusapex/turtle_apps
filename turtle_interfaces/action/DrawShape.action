@@ -1,0 +1,8 @@
+int8 shape_type             # Define square or spiral movement
+float32 side_length         # Length of the side for a square
+---
+bool success
+string message
+---
+int8 current_side           # The side currently being drawn (1-4)
+string percent_complete     # Overall progress (0.0 to 1.0)
